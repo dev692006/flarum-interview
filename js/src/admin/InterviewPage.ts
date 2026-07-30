@@ -135,18 +135,38 @@ export default class InterviewPage extends ExtensionPage {
         field.type !== 'textarea'
           ? m('.Form-group', [
               m('label', app.translator.trans('dev692006-interview.admin.options')),
-              m('textarea.FormControl', {
-                value: field.options.join('\n'),
-                rows: 4,
-                placeholder: app.translator.trans('dev692006-interview.admin.options_help'),
-                oninput: (event: InputEvent) =>
-                  update({
-                    options: (event.target as HTMLTextAreaElement).value
-                      .split('\n')
-                      .map((option) => option.trim())
-                      .filter(Boolean),
-                  }),
-              }),
+              m(
+                '.InterviewOptionEditor',
+                field.options.map((option, optionIndex) =>
+                  m('.InterviewOptionEditor-row', [
+                    m('input.FormControl', {
+                      value: option,
+                      placeholder: app.translator.trans('dev692006-interview.admin.option_placeholder'),
+                      maxlength: 255,
+                      oninput: (event: InputEvent) => {
+                        field.options[optionIndex] = (event.target as HTMLInputElement).value;
+                      },
+                    }),
+                    m(
+                      'button.Button.Button--icon',
+                      {
+                        type: 'button',
+                        title: app.translator.trans('dev692006-interview.admin.remove_option'),
+                        onclick: () => field.options.splice(optionIndex, 1),
+                      },
+                      m('i.fas.fa-trash')
+                    ),
+                  ])
+                )
+              ),
+              m(
+                'button.Button.InterviewOptionEditor-add',
+                {
+                  type: 'button',
+                  onclick: () => field.options.push(''),
+                },
+                [m('i.fas.fa-plus'), ` ${app.translator.trans('dev692006-interview.admin.add_option')}`]
+              ),
             ])
           : null,
       ]
@@ -185,6 +205,10 @@ export default class InterviewPage extends ExtensionPage {
   }
 
   save() {
+    this.fields.forEach((field) => {
+      field.options = Array.from(new Set(field.options.map((option) => option.trim()).filter(Boolean)));
+    });
+
     const invalid = this.fields.some((field) => !field.title.trim() || (field.type !== 'textarea' && field.options.length === 0));
 
     if (invalid) {

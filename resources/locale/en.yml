@@ -13,7 +13,9 @@ dev692006-interview:
     required: Required
     active: Active
     options: Options
-    options_help: One option per line
+    add_option: Add option
+    option_placeholder: Option name
+    remove_option: Remove option
     move_up: Move up
     move_down: Move down
     validation_error: Every field needs a title. Choice fields also need at least one option.

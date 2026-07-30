@@ -13,7 +13,9 @@ dev692006-interview:
     required: Obrigatório
     active: Ativo
     options: Opções
-    options_help: Uma opção por linha
+    add_option: Adicionar opção
+    option_placeholder: Nome da opção
+    remove_option: Remover opção
     move_up: Mover para cima
     move_down: Mover para baixo
     validation_error: Todo campo precisa de título. Campos de escolha também precisam de pelo menos uma opção.
