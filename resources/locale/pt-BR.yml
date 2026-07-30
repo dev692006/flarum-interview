@@ -1,0 +1,40 @@
+dev692006-interview:
+  admin:
+    title: Campos da entrevista
+    subtitle: Crie as perguntas exibidas no cadastro. Campos inativos continuam visíveis em entrevistas antigas.
+    add_field: Adicionar campo
+    save: Salvar campos
+    saving: Salvando...
+    saved: Campos da entrevista salvos.
+    untitled: Campo sem título
+    field_title: Título
+    description: Descrição
+    type: Tipo do campo
+    required: Obrigatório
+    active: Ativo
+    options: Opções
+    options_help: Uma opção por linha
+    move_up: Mover para cima
+    move_down: Mover para baixo
+    validation_error: Todo campo precisa de título. Campos de escolha também precisam de pelo menos uma opção.
+    permission:
+      review: Analisar e decidir entrevistas de cadastro
+    types:
+      textarea: Texto longo
+      checkbox: Caixas de seleção
+      radio: Botões de opção
+      select: Lista de seleção
+      multi-select: Seleção múltipla
+
+  forum:
+    status:
+      pending: Pendente
+      approved: Aprovada
+      rejected: Rejeitada
+    review:
+      nav: Entrevista
+      title: Entrevista de cadastro
+      no_answer: Sem resposta
+      approve: Aprovar
+      reject: Rejeitar
+      saved: Decisão da entrevista salva.

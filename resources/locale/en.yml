@@ -1,0 +1,40 @@
+dev692006-interview:
+  admin:
+    title: Interview fields
+    subtitle: Create the questions shown in the sign-up form. Inactive fields stay visible in past interviews.
+    add_field: Add field
+    save: Save fields
+    saving: Saving...
+    saved: Interview fields saved.
+    untitled: Untitled field
+    field_title: Title
+    description: Description
+    type: Field type
+    required: Required
+    active: Active
+    options: Options
+    options_help: One option per line
+    move_up: Move up
+    move_down: Move down
+    validation_error: Every field needs a title. Choice fields also need at least one option.
+    permission:
+      review: Review and decide registration interviews
+    types:
+      textarea: Long text
+      checkbox: Checkboxes
+      radio: Radio buttons
+      select: Select
+      multi-select: Multi-select
+
+  forum:
+    status:
+      pending: Pending
+      approved: Approved
+      rejected: Rejected
+    review:
+      nav: Interview
+      title: Registration interview
+      no_answer: No answer
+      approve: Approve
+      reject: Reject
+      saved: Interview decision saved.

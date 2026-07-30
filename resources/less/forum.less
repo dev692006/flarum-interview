@@ -1,0 +1,79 @@
+.InterviewSignUp {
+  text-align: left;
+}
+
+.InterviewField {
+  margin-top: 20px;
+
+  > label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+  }
+}
+
+.InterviewField-required {
+  color: @error-color;
+}
+
+.InterviewOptions {
+  display: grid;
+  gap: 8px;
+}
+
+.InterviewOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
+
+.InterviewReviewPage {
+  max-width: 760px;
+}
+
+.InterviewReviewPage-heading,
+.InterviewReviewPage-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.InterviewReviewPage-heading {
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.InterviewAnswer {
+  margin-bottom: 18px;
+  padding: 16px;
+  border: 1px solid @control-bg;
+  border-radius: @border-radius;
+
+  h3 {
+    margin: 0 0 8px;
+  }
+
+  div {
+    white-space: pre-wrap;
+  }
+}
+
+.InterviewStatus {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: @control-bg;
+  font-weight: bold;
+}
+
+.InterviewStatus--approved {
+  color: #1b7f3a;
+}
+
+.InterviewStatus--rejected {
+  color: @error-color;
+}
+
+.InterviewReviewPage-actions {
+  margin-top: 24px;
+}

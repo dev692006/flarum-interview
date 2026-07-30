@@ -1,0 +1,50 @@
+.InterviewAdminPage {
+  max-width: 900px;
+}
+
+.InterviewFieldCard {
+  margin: 18px 0;
+  padding: 18px;
+  border: 1px solid @control-bg;
+  border-radius: @border-radius;
+  background: @body-bg;
+}
+
+.InterviewFieldCard--inactive {
+  opacity: 0.65;
+}
+
+.InterviewFieldCard-heading,
+.InterviewAdminPage-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.InterviewFieldCard-heading {
+  margin-bottom: 18px;
+}
+
+.InterviewFieldCard-grid {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(180px, 1fr);
+  gap: 18px;
+}
+
+.InterviewFieldCard-checks {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.InterviewAdminPage-actions {
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+@media @phone {
+  .InterviewFieldCard-grid {
+    grid-template-columns: 1fr;
+  }
+}

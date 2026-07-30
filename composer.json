@@ -1,0 +1,53 @@
+{
+    "name": "dev692006/flarum-interview",
+    "description": "Custom registration interviews with moderator approval for Flarum",
+    "keywords": [
+        "flarum",
+        "registration",
+        "approval",
+        "custom-fields"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "php": "^7.3 || ^8.0",
+        "flarum/core": "^1.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dev692006\\Interview\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Interview",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-clipboard-check",
+                "backgroundColor": "#3157a4",
+                "color": "#fff"
+            }
+        }
+    },
+    "support": {
+        "issues": "https://github.com/dev692006/flarum-interview/issues",
+        "source": "https://github.com/dev692006/flarum-interview"
+    },
+    "authors": [
+        {
+            "name": "Ramon",
+            "homepage": "https://github.com/dev692006"
+        }
+    ],
+    "autoload-dev": {
+        "psr-4": {
+            "Dev692006\\Interview\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "scripts": {
+        "test": "phpunit tests"
+    }
+}

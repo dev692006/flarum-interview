@@ -1,0 +1,7 @@
+/.github export-ignore
+/js/node_modules export-ignore
+/js/src export-ignore
+/tests export-ignore
+.editorconfig export-ignore
+.gitignore export-ignore
+CHANGELOG.md export-ignore
